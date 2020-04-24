@@ -1,8 +1,8 @@
 ## Flutter Examples
 
 <ul>
-  <li>Home
-  <li>Examples
+  <li><b>Home</b>
+  <li><b>Examples</b>
     <ul>
       <li>Age Calculator</li>
       <li>BMI Calculator</li>
@@ -12,7 +12,7 @@
       <li>Paint</li>
       <li>TicTacToe</li>
     </ul>
-  <li>Clones
+  <li><b>Clones</b>
     <ul>
       <li>Gmail</li>
       <li>Instagram</li>
